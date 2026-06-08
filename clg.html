@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DCSMAT Institutions - Official Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: white; color: #333; }
+        header { background-color: #FE5000; color: white; padding: 1rem; display: flex; flex-direction: column; }
+        .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem; }
+        .logo-section { display: flex; flex-direction: row; align-items: center; }
+        .logo-section img { margin-right: 0.5rem; }
+        .logo-section h2 { margin: 0; font-size: 1.5rem; }
+        nav ul { list-style: none; padding: 0; margin: 0; display: flex; }
+        nav li { margin-right: 20px; }
+        nav a { color: white; text-decoration: none; }
+        nav a:hover { color: #FFD700; text-decoration: underline; }
+        .news-ticker { overflow: hidden; white-space: nowrap; background-color: white; color: black; padding: 0.5rem; }
+        .news-ticker p { margin: 0; animation: scroll 20s linear infinite; }
+        @keyframes scroll {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        .banner-images { display: flex; justify-content: center; margin: 1rem 0; }
+        .banner-images img { margin: 0 0.5rem; transition: transform 0.3s ease;}
+        .banner-images img:nth-child(1):hover, .banner-images img:nth-child(2):hover, .banner-images img:nth-child(3):hover { transform: scale(1.1); }
+        .course-search { position: relative; text-align: left; margin: 1rem 0; padding-left: 2rem; }
+        .course-search .search-icon { position: absolute; left: 2rem; top: 50%; transform: translateY(-50%); color: #FE5000; font-size: 1.2rem; }
+        .course-search input { padding: 0.5rem 0.5rem 0.5rem 2.5rem; width: 300px; font-size: 1rem; border: 2px solid #FE5000; border-radius: 5px; }
+        .courses-offered { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin: 1rem 0; border: 4px solid #FE5000; padding: 1rem; border-radius: 15px; }
+        .course-item { border: 1px solid #FE5000; padding: 1rem; text-align: center; background-color: #f9f9f9; border-radius: 10px; }
+        .course-item img { width: 100%; height: 150px; object-fit: cover; margin-bottom: 0.5rem; }
+        .course-item h4 { margin: 0.5rem 0; }
+        .course-item a { color: #FE5000; text-decoration: none; }
+        .course-item a:hover { text-decoration: underline; }
+        .course-item p { font-size: 0.9rem; }
+        .center-image { text-align: center; margin: 2rem 0; }
+        .center-image img { width: 1200px; height: 600px; transition: transform 0.3s ease; }
+        .center-image img:hover { transform: scale(1.1); }
+        .stats { display: flex; justify-content: center; gap: 2rem; margin: 1rem 0; }
+        .stat-item { text-align: center; }
+        .stat-label { color: #FE5000; font-weight: bolder; font-size: 1.8rem; }
+        .stat-number { color: black; font-weight: bold; font-size: 1.5rem; }
+        .about-content { display: flex; align-items: center; gap: 2rem; border: 4px solid #FE5000; padding: 1rem; border-radius: 15px;}
+        .about-content img { width: 300px; height: 200px; object-fit: cover; border-radius: 10px; }
+        .about-text { flex: 1; }
+        section { padding: 2rem; min-height: 400px; }
+        h1, h2, h3 { color:#FE5000; }
+        footer { background-color: #FE5000; color: white; padding: 2rem; display: flex; justify-content: space-around; flex-wrap: wrap; }
+        .footer-section { margin: 0 1rem; }
+        .footer-section h4 { margin-bottom: 0.5rem; }
+        .footer-section ul { list-style: none; padding: 0; }
+        .footer-section li { margin-bottom: 0.25rem; display: flex; align-items: center; }
+        .footer-section li img { width: 20px; height: 20px; margin-right: 0.5rem; }
+        .footer-section a { color: white; text-decoration: none; }
+        .footer-section a:hover { text-decoration: underline; }
+        .footer-bottom { text-align: center; margin-top: 1rem; width: 100%; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="logo-section">
+                <img src="C:\Users\afnas\OneDrive\Desktop\clg\images\dc.png" height="50" width="50" alt="DCSMAT Logo">
+                <h2 style="color: white;">DCSMAT INSTITUTIONS</h2>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#academics">Academics</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
+                    <li><a href="#admissions">Admissions</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="news-ticker">
+            <p>Latest Update: Admissions open for 2024-2025 academic year. Check out our new facilities and academic programs! - The MGU UGP Honours results have been published; please check them.</p>
+        </div>
+    </header>
+
+    <main>
+        <div class="banner-images">
+            <img src="C:\Users\afnas\OneDrive\Desktop\clg\images\photo_2026-02-10_18-04-16.jpg" alt="banner 1" width="502">
+            <img src="C:\Users\afnas\OneDrive\Desktop\clg\images\cover-1.gif" alt="banner 2" width="501">
+            <img src="C:\Users\afnas\OneDrive\Desktop\clg\images\photo_2026-02-10_18-04-17.jpg" alt="banner 3" width="500">
+        </div>
+
+        <div class="course-search">
+            <span class="search-icon"><i class="fas fa-search"></i></span>
+            <input type="text" id="course-search-input" placeholder="Search for courses...">
+        </div>
+
+        <section id="home">
+            <h2>Welcome to DCSMAT Institutions</h2>
+            <p>Where knowledge meets nature and ambition finds direction. At DCSMAT Vagamon, we shape future leaders through quality education, innovation, and values—set amidst the serene hills of Vagamon.</p>
+            <p>Our mission is to empower students with knowledge, skills, and values to succeed in a dynamic world.</p>
+            <h3>Courses Offered</h3>
+            <div class="courses-offered">
+                <div class="course-item" >
+                    <img src="C:\Users\afnas\OneDrive\Desktop\clg\images\FUorWmBFWGYn1SmMZcOP4JD6zcRMkMNwMy3omXJq.png" alt="BBA Course Image">
+                    <h4><a href="bba.html" >BBA- Bachelor of Business Administration</a></h4>
+                    <p>This is an undergraduate business management program extending over 2 or 4 years with multiple entry / exit options and conducted over 6 or 8 semesters.
+                         Students are introduced to various management streams and they go on to acquire integrated skills sets, developing sound theoretical understanding and application skills. </p>
+                </div>
+                <div class="course-item">
+                    <img src="C:\Users\afnas\OneDrive\Desktop\clg\images\bca-1.jpg" alt="BCA Course Image">
+                    <h4><a href="bca.html" >BCA- Bachelor of Computer Applications</a></h4>
+                    <p>Our 4 year Bachelor of Computer Application program (Honours) at DCSMAT is affiliated to AICTE under the New Curriculum and Credit Framework 2024.
+                         Students could opt to study the program over 3/4 years with multiple entry and exit points.  
+                         The course offers skill and work- based courses that equip students with cutting edge-technological knowledge and problem solving skills that encompass computer science and programming, data analytics, artificial intelligence, cyber security and cloud computing. </p>
+                </div>
+                <div class="course-item">
+                    <img src="C:\Users\afnas\OneDrive\Desktop\clg\images\BVA.webp" alt="BAVA Course Image">
+                    <h4><a href="bava.html">BAVA - Bachelor of Visual   Arts</a>  </h4>
+                    <p>The B.Des program extends over 4 years and is an immersive experience that integrates explorative and experiential learning to achieve a high degree of imaginative development in our students. Imaginations that will one day address aesthetic and conceptual challenges in product, interface and spatial design. In our campus’ collaborative learning environment students acquire professional design skills in tandem with teamwork and leadership. </p>
+                </div>
+                <div class="course-item">
+                    <img src="C:\Users\afnas\OneDrive\Desktop\clg\images\B_arch_c737d2a4bc.webp" alt="BArch Course Image">
+                    <h4><a href="barch1.html">BArch - Bachelor of Architecture</a>  </h4>
+                    <p>The 5 year B.Arch course is affiliated to the Mahatma Gandhi University and approved by the Council of Architecture, New Delhi. 
+                        The course adopts a holistic, integrated and sustainable approach to learning the fundamentals and complexities of architecture, examining historical and contemporary pedagogies to address the challenges and consequentially the opportunities that graduating students will confront.</p>
+                </div>
+                <div class="course-item">
+                    <img src="C:\Users\afnas\OneDrive\Desktop\clg\images\Students-can-choose-the-best-One-Year-MBA-Programmes-1024x576.jpg" alt="MBA Course Image">
+                    <h4><a href="mba.html" >MBA - Master of Business Administration</a> </h4>
+                    <p>This two-year Master’s programme in Business Management is divided into four semesters, with an average duration of six months each. The programme embraces rigorous theoretical learning and research, combined with hands-on exposure to diverse industry practices and periodic interactions with domain experts.
+                        Advanced business education for leadership roles. Covers strategic management, marketing, and operations in a global context.</p>
+                </div>
+            </div>
+            <div class="center-image">
+                <img src="C:\Users\afnas\OneDrive\Desktop\clg\images\clg-banner.webp" alt="Center Image" id="campus-image">
+            </div>
+            <div class="stats">
+                <div class="stat-item">
+                    <p class="stat-label">Established</p>
+                    <p class="stat-number"><span id="year">0</span></p>
+                </div>
+                <div class="stat-item">
+                    <p class="stat-label">Students</p>
+                    <p class="stat-number"><span id="students">0</span>+</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <div class="about-content">
+                <img src="C:\Users\afnas\OneDrive\Desktop\clg\images\dc-2-2eed.webp" alt="About Us Image">
+                <div class="about-text">
+                    <p><b>Dominic Chacko Kizhakemuri </b>(12 January 1914 – 26 January 1999) was an Indian writer, activist, freedom-fighter and book publisher from Kerala. He founded the book publishing company known as DC Books.
+
+                      He played a pivotal role in abolishing sales tax on books in the erstwhile state of Travancore.
+                      This move influenced the then Prime Minister Jawaharlal Nehru to abolish sales tax on books across India. He was awarded Padma Bhushan in 1999.[1] He was instrumental in promoting Malayalam, a South Indian language, through his writings as an author, and was a columnist for various publications and through his printing and publishing company, 
+                      DC Books and retail concern Current Books</p>
+                </div>
+            </div>
+        </section>
+
+        
+    </main>
+
+    <footer>
+        <div class="footer-section">
+            <h4>Courses Offered</h4>
+            <ul>
+                <li>MBA (Trivandrum)</li>
+                <li>MBA (Vagamon)</li>
+                <li>B Arch (Trivandrum)</li>
+                <li>B Arch (Vagamon)</li>
+                <li>B Design (Trivandrum)</li>
+                <li>BBA (Vagamon)</li>
+                <li>BCA (Vagamon)</li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Social</h4>
+            <ul>
+                <li><img src="C:\Users\afnas\OneDrive\Desktop\clg\images\download (2).png" alt="Facebook"><a href="#">Facebook</a></li>
+                <li><img src="C:\Users\afnas\OneDrive\Desktop\clg\images\download.jpg" alt="Instagram"><a href="#">Instagram</a></li>
+                <li><img src="C:\Users\afnas\OneDrive\Desktop\clg\images\download.png" alt="LinkedIn"><a href="#">LinkedIn</a></li>
+                <li><img src="C:\Users\afnas\OneDrive\Desktop\clg\images\download (1).png" alt="YouTube"><a href="#">YouTube</a></li>
+            </ul>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 DCSMAT Institutions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function animateCounter(element, target, duration) {
+            let start = 0;
+            let increment = target / (duration / 16); 
+            let timer = setInterval(() => {
+                start += increment;
+                if (start >= target) {
+                    start = target;
+                    clearInterval(timer);
+                }
+                element.textContent = Math.floor(start);
+            }, 16);
+        }
+
+        const campusImage = document.getElementById('campus-image');
+        campusImage.addEventListener('mouseenter', () => {
+            const yearElement = document.getElementById('year');
+            const studentsElement = document.getElementById('students');
+            animateCounter(yearElement, 2002, 2000); 
+            animateCounter(studentsElement, 500, 2000); 
+        });
+
+     
+        const searchInput = document.getElementById('course-search-input');
+        const courseItems = document.querySelectorAll('.course-item');
+
+        searchInput.addEventListener('input', () => {
+            const query = searchInput.value.toLowerCase().trim();
+            courseItems.forEach(item => {
+                const courseName = item.querySelector('h4 a').textContent.toLowerCase();
+                if (courseName.includes(query)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+
+        searchInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                const query = searchInput.value.toLowerCase().trim();
+                if (query === 'bba') {
+                    window.location.href = 'bba.html';
+                } else if (query === 'barch') {
+                    window.location.href = 'barch1.html';
+                } else {
+                  
+                    alert('No exact match found. Please search for "bba" or "barch".');
+                }
+            }
+        });
+    </script>
+</body>
+</html>
